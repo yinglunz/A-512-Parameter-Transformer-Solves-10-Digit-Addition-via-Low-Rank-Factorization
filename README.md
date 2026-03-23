@@ -124,6 +124,10 @@ evaluate_checkpoints.py  # Multi-seed evaluation script
 report.pdf               # Technical report
 ```
 
+## Notes
+
+This project was developed with substantial coding assistance from Claude Opus 4.6; I guided the exploration of low-rank factorization and tied KV, and verified results with `evaluate_checkpoints.py`.
+
 ## References
 
 - D. Papailiopoulos, "Glove box challenge: smallest transformer for 10-digit addition," 2026. [GitHub](https://github.com/anadim/smallest-addition-transformer-codex)
